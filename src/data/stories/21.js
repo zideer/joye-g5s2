@@ -16,7 +16,7 @@ export default {
       "Warm children's picture-book illustration, soft gouache textures, a Chinese living room at early summer dusk. A nearly two-year-old boy looks up pointing out of the window, mouth open mid-question; a braided girl crouches to his eye level with a small notebook and pen, smiling; grandma on the sofa snapping green beans, eyes crinkled in laughter; rosy sunset light through the window on old wooden floor; a warm cup and a cat plush on the tea table. Warm, homely, playful mood, no readable text. 4:3."
   },
   body: [
-    '五月二十六日，星期二。',
+    '五月二十六日，星期一。',
     '弟弟一岁十一个月，进入了一个新的年纪。',
     '这个年纪，叫“为什么”。',
     '早上七点，第一声“为什么”从宝宝椅上响起来。',
