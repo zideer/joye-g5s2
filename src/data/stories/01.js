@@ -9,9 +9,9 @@ export default {
     '二月十日，开学。春节的红灯笼还挂在小区门口，北楼四层的教室却已经暖烘烘的。寒假里陈老师留了一项没有本子的作业：问自己十个真问题。今天，四十个人把十个问题摊在桌面上：恒之问星星，依菡问雪，子默问人为什么要学习，清和问书为什么有最后一页。轮到佳宜，她把第十个问题轻轻念了出来：“为什么我越长大，越不敢举手？”',
   cover: {
     src: 'images/stories/01.webp',
-    alt: '二月的五年级教室，黑板上写着“真问题”三个字，孩子们举着写满问题的纸条，窗外红灯笼和光秃秃的樟树枝',
+    alt: '二月的五年级教室，扎星星发夹的女孩捧着翻开的笔记本，戴圆眼镜的男孩和穿红运动服的男孩举着纸条，同学们围坐；黑板上画着几枚粉笔问号，窗外光秃秃的樟树枝旁挂着红灯笼',
     description:
-      '开学第一天的中国小学教室：暖气融融，黑板上用粉笔写着三个大字和一圈小问号；孩子们围坐，手里举着大小不一的纸条，有人笑、有人认真；窗外的居民楼门口还挂着红灯笼，一棵大樟树光着枝丫立在晨光里；讲台上一只旧铁盒和一摞新本子。温暖、新鲜、带一点郑重其事的气氛。',
+      '开学第一天的中国小学教室：暖意融融，黑板上画着几枚粉笔问号；孩子们围坐，有人捧着问题本，有人举着写满问题的纸条，有人笑、有人认真；窗外老樟树光着枝丫，居民楼门口还挂着红灯笼；晨光落在课桌上。温暖、新鲜、带一点郑重其事的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese fifth-grade classroom on the first day of the spring semester. The blackboard reads three big chalk characters with little question marks around them; children sit in a loose circle holding handwritten paper slips, some laughing, some serious; outside the window red lanterns hang at a residential gate and a tall camphor tree stands bare in morning light; an old tin box and a stack of fresh notebooks on the teacher's desk. Warm, fresh, quietly ceremonial mood, no readable text. 4:3."
   },

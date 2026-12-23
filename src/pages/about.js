@@ -197,7 +197,7 @@ export const aboutPage = {
             <div class="site-facts__item">
               <span>${icon('sun')}</span>
               <h3>所有图片都在本地</h3>
-              <p>站内不引用任何外部图片链接。每张插画都以本地 WebP 文件加载，并为图片准备了替代文字与本地占位图。</p>
+              <p>站内不引用任何外部图片链接。每张插画都以本地 WebP 文件加载，并配有替代文字与加载失败时的本地占位图。</p>
             </div>
             <div class="site-facts__item">
               <span>${icon('leaf')}</span>

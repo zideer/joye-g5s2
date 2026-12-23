@@ -9,9 +9,9 @@ export default {
     '父亲节，佳宜发愁送什么。问爸爸，爸爸说“什么都不要”。早上弟弟先送出礼物：一张画着两个圆的卡片，一个大的，一个小的。上午，爸爸下楼帮王德明爷爷修收音机——开学时修过一次，音量旋钮还松着。中午王爷爷送来一篮黄瓜和一小袋自己炒的茶。佳宜用零花钱买了新螺丝刀，爸爸收进抽屉“备用”，手里还是那把缠着旧胶布的老伙计。她明白了：爸爸的礼物，是别人的谢谢。',
   cover: {
     src: 'images/stories/25.webp',
-    alt: '初夏的楼门口台阶上，一位爸爸蹲着修一台老式收音机，一位白发老人坐在旁边看，扎羊角辫的女孩端着水杯站在旁边，一个快两岁的男孩凑在工具箱边扒着看',
+    alt: '初夏的楼门口台阶上，一位爸爸蹲着用缠着胶布的螺丝刀修一台老式收音机，白发老人坐在小凳上笑呵呵地看；扎星星发夹的女孩捧着一杯水站在旁边，一个快两岁的男孩蹲在敞开的工具箱前好奇地张望',
     description:
-      '夏日午前的居民楼门口：一位父亲蹲在台阶上，膝盖上摊着打开的旧收音机，手里握着一把缠着胶布的老螺丝刀；一位白发老人搬了小凳坐在旁边，笑呵呵地看着；扎羊角辫的女孩端着一杯水站在一旁；一个快两岁的小男孩扒着敞开的铁皮工具箱，好奇地往里探头；阳光把树叶的影子洒在地上。日常、温暖、带一点敬意的气氛。',
+      '夏日午前的居民楼门口：一位父亲蹲在台阶上，膝盖上摊着旧收音机，手里握着一把缠着胶布的螺丝刀；一位白发老人坐在小木凳上，笑呵呵地看着；扎星星发夹的女孩双手端着一杯水站在一旁；一个快两岁、穿浅色短袖短裤的小男孩蹲着，探头往敞开的铁皮工具箱里看；阳光穿过树叶，把斑驳的影子洒在墙上和台阶上。日常、温暖、带一点敬意的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, the entrance of a Chinese apartment building on a sunny late-spring morning. A father squats on the steps repairing an old radio on his knees, holding an old screwdriver with taped handle; a white-haired old man sits on a small stool watching happily; a braided girl stands by with a cup of water; a nearly two-year-old boy peers curiously into an open metal toolbox; dappled leaf shadows on the ground. Everyday, warm, quietly respectful mood, no readable text. 4:3."
   },

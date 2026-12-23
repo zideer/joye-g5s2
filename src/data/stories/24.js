@@ -9,9 +9,9 @@ export default {
     '六月，学校少代会征集“红领巾提案”。子默想提食堂，依菡想提美术教室，讨论了半天，最后是佳宜的小发现胜出：学校走廊的挂钟，比手机慢三分钟。小队分头调查：全校四十七个钟，慢了的有三十一个。提案写清现状、证据和建议，交上去。答复来了：暑假统一更换电波钟。陈老师说：提案不大，但这是你们第一次让学校听见自己的声音。',
   cover: {
     src: 'images/stories/24.webp',
-    alt: '课间走廊上，一个男孩踮脚扶着墙上的圆形挂钟对表，一个胖男孩举着手机报时间，扎羊角辫的女孩在表格上记录；走廊尽头有几个孩子也在看另一个钟',
+    alt: '课间走廊上，戴圆眼镜的男孩踮着脚伸手去够墙上的圆形挂钟，手腕上戴着手表；胖男孩把手机举向挂钟，屏幕上是一片空白；扎星星发夹的女孩端着画着格子的垫板记录；走廊尽头两个同学也在看另一只钟',
     description:
-      '小学教学楼走廊课间：墙上挂着一个老式圆形挂钟，一个瘦男孩踮着脚仰头对比时间，一个胖男孩举着手机大喊时间，扎羊角辫的女孩拿着记录表写字，神情认真；走廊另一头，两个同学也在核对另一个挂钟；阳光从走廊窗外斜进来，照在打磨过的水磨石地面上。认真、有点忙碌、带着孩子式热忱的气氛。',
+      '小学教学楼走廊课间：墙上挂着一只老式圆形挂钟，钟面上只有刻度、没有数字；戴圆眼镜的男孩踮着脚伸手去够它，腕上的手表对着钟面；扎星星发夹的女孩端着画着格子、打着小勾的垫板，认真记录；胖男孩站在一旁举着手机，屏幕亮着一片空白；走廊另一头，两个同学也在抬头核对另一只挂钟；阳光从走廊窗外照进来，落在地面上。认真、有点忙碌、带着孩子式热忱的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese school corridor during break. An old round wall clock; a thin boy on tiptoe comparing time against it, a chubby boy holding up a phone calling out the time, a braided girl filling a clipboard chart, all serious; farther down two classmates check another clock; sunlight slants through corridor windows onto polished terrazzo floor. Earnest, busy, childishly earnest mood, no readable text. 4:3."
   },

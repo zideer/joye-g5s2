@@ -9,9 +9,9 @@ export default {
     '五月六日，立夏。奶奶煮了一锅蛋，用彩线编了蛋兜，说立夏要斗蛋、称人。学校里课间摆开“斗蛋擂台”：子默带来一只乡下鹅蛋，撞翻了半个班，最后挑战陈老师——被一颗平平常常的鸡蛋碰碎。晚上，奶奶搬出老秤称人，弟弟被塞进箩筐吊起来，吓得直蹬腿。立夏称人，不疰夏：称的不是肉，是一家人这一年趟过的日子。',
   cover: {
     src: 'images/stories/17.webp',
-    alt: '立夏的课间，几个孩子举着彩线蛋兜碰蛋，一个胖男孩得意地举着一只大鹅蛋，蛋壳上画着笑脸；旁边女孩的蛋上画着脸谱，桌上是碎蛋壳',
+    alt: '立夏的课间，一个胖男孩得意地举着一只画着笑脸的大鹅蛋，扎双辫的女孩捧着一只画了脸谱的蛋舍不得碰，扎星星发夹的女孩拎着彩线蛋兜笑着看；桌上是碎蛋壳，窗外石榴花红',
     description:
-      '初夏的教室课间：几个孩子举着用彩线编的蛋兜互相碰蛋——一个胖男孩高高举着一只大鹅蛋，蛋壳上用马克笔画着笑脸，神气活现；扎羊角辫的女孩捧着一只画了脸谱的鸡蛋，有点舍不得碰；桌上摊着碎蛋壳和几颗完好的蛋；窗户开着，风吹进来，窗外石榴花红；光感明亮温暖。热闹、欢腾、带点童趣庄重的气氛。',
+      '初夏的教室课间：孩子们用彩线编的蛋兜碰蛋——一个胖男孩高高举着一只大鹅蛋，蛋壳上用马克笔画着笑脸，神气活现；扎双辫、系着红丝带的女孩捧着一只画了脸谱的鸡蛋，有点舍不得碰；扎星星发夹的女孩手里拎着彩线蛋兜，笑得眯起眼；桌上摆着碎蛋壳和几颗完好的蛋；窗户开着，窗外石榴花红；光感明亮温暖。热闹、欢腾、带点童趣庄重的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom during break at the Start of Summer festival. Children hold eggs in woven colorful string pouches and knock them together — a chubby boy proudly raising a big goose egg with a marker-drawn smiley face, a braided girl holding a painted opera-face egg protectively; cracked shells and intact eggs on the desks; window open with summer breeze, pomegranate flowers red outside. Lively, cheerful, subtly ceremonial mood, no readable text. 4:3."
   },

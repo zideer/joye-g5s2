@@ -9,9 +9,9 @@ export default {
     '三月五日，学雷锋日。四叶草小队去社区帮独居的王爷爷整理屋子。最难的活儿不是擦窗，是整理一本旧相册：王爷爷指着一张张照片问“这是谁来着”，好多名字已经记不清了，可照片背后的字，是他自己一笔一画写的。恒之把爷爷的问题记进了问题银行：“记不住的事，算不算发生过？”回来的路上，玉兰开了。',
   cover: {
     src: 'images/stories/05.webp',
-    alt: '三月的旧居民楼里，白发老人和四个孩子围着桌上的旧相册，窗外一树白玉兰开得正好',
+    alt: '三月的旧居民楼里，白发老人指着桌上的旧相册讲着什么，四个孩子围在旁边，戴圆眼镜的男孩举着放大镜看照片；窗外一树白玉兰开得正好',
     description:
-      '三月上午的旧居民楼客厅：木桌上摊着一本布面旧相册，黑白照片一页页；白发老人微微俯身，手指停在一张照片上；四个孩子围在旁边，一个女孩捧着本子记录，一个男孩戴着圆框眼镜凑近看；窗外一树白玉兰开得正盛，阳光把花影投在窗帘上。安静、温柔、带着一点时光重量的气氛。',
+      '三月上午的旧居民楼客厅：木桌上摊着一本布面旧相册，黑白照片一页页；白发老人微微俯身，手指停在一张照片上；四个孩子围在旁边，扎星星发夹的女孩捧着本子记录，戴圆框眼镜的男孩举着放大镜凑近看，穿红运动服的男孩和穿淡紫开衫的女孩也探头望着；窗外一树白玉兰开得正盛，阳光把花影投在窗帘上。安静、温柔、带着一点时光重量的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an old apartment living room on a March morning. A cloth-bound photo album lies open on a wooden table with black-and-white photographs; an elderly man leans forward, his finger resting on one photo; four children gather around, a girl holding a notebook, a boy with round glasses leaning close; outside the window a white magnolia tree in full bloom, flower shadows cast on the curtain. Quiet, tender, gently nostalgic mood, no readable text. 4:3."
   },

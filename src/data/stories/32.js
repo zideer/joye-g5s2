@@ -9,9 +9,9 @@ export default {
     '七月一日，发卷子。数学第九十六，语文九十二。作文《我学会了问》扣了四分，陈老师的评语写着：“情真意切，但‘承认’之后，可再往前一步。”佳宜盯着评语想了很久，回家把作文的最后一段改了：从“我还不敢举手”，改成了那次期末考场上为全班举的手。弟弟看见了，也拿一张白纸来要卷子，佳宜给他画了一个笑脸，一百分，他贴在了额头上。',
   cover: {
     src: 'images/stories/32.webp',
-    alt: '课桌上摊开一张语文卷子，作文格末尾有红笔写的评语，旁边是改过的一段话；一个扎羊角辫的女孩握着笔，表情若有所思；桌上另有数学卷子一角',
+    alt: '课桌上摊开一张画着格子的卷子，格子里只有一行行铅笔波浪线和红笔画的圈、勾；旁边一张小纸片上也是几道波浪线和一枚红勾；扎星星发夹的女孩托着腮，一手握着笔，若有所思地微笑',
     description:
-      '夏日的课桌特写：摊开的语文试卷，作文格子里是工整的孩子字迹，末尾有红笔写的几行评语和一个红色的分数；旁边一张便笺上写着改过的一段文字，笔迹略新；一个扎羊角辫的女孩握着笔托着腮，目光落在评语上，若有所思；桌角压着数学卷子的一角，露出鲜红的分数；窗外蝉鸣般的强光。安静、沉思、微微发亮的气氛。',
+      '夏日的课桌特写：摊开的卷子被划成一格一格，每格里只有几道简简单单的铅笔波浪线，上面落着红笔画的圈、波浪线和勾；旁边一张小纸片上也是几道波浪线，附着一枚红勾；扎星星发夹的女孩一手托腮，一手握着铅笔，目光落在纸上，若有所思，嘴角带着一点被触动的笑；窗外夏日的光强烈而温暖，纸面泛着柔光。安静、沉思、微微发亮的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a close view of a school desk in summer. An open Chinese exam paper, neat child handwriting in the composition grid, a few lines of red-ink comments and a red score at the end; a note beside it with a rewritten paragraph in fresher ink; a braided girl holding a pen, chin on hand, eyes on the comments, thoughtful; a corner of a math paper with a red score peeking out; strong summer light outside. Quiet, pensive, faintly glowing mood, no readable text. 4:3."
   },

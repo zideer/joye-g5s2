@@ -9,9 +9,9 @@ export default {
     '弟弟进入“为什么”的年纪，一天到晚追着人问：粥为什么烫，猫为什么不过来，月亮为什么跟着走。全家人的回答各不相同：爸爸讲道理，奶奶讲经验，妈妈爱反问，佳宜学着把问题记下来——学陈老师的样子，给弟弟建了一个问题本。一个星期记了四十三问。睡前他问最后一个：“为什么，要睡觉？”佳宜答：因为明天，还有为什么。',
   cover: {
     src: 'images/stories/21.webp',
-    alt: '家里的客厅傍晚，一个快两岁的男孩仰着脸伸手指着窗外追问，扎羊角辫的女孩蹲下来和他平视，手里拿着小本子和笔；奶奶在沙发上择菜笑着看',
+    alt: '家里的客厅傍晚，一个快两岁的男孩站在窗前，仰头伸手指着窗外追问；扎星星发夹的女孩蹲下来和他平视，手里拿着翻开的小本子和笔；奶奶在沙发边择菜，茶几上蹲着一只猫玩偶',
     description:
-      '初夏傍晚的家中客厅：一个快两岁的小男孩仰着脸，一手指着窗外，嘴巴张着像在追问；扎羊角辫的女孩蹲下来与他平视，手里拿着一个小本子和一支笔，笑着；奶奶坐在沙发上择豆角，笑得眯起眼；窗外晚霞把钱红的颜色照进来，落在旧木地板上；茶几上有半杯温水和一只猫形玩偶。温暖、家常、充满童趣的气氛。',
+      '初夏傍晚的家中客厅：一个快两岁的小男孩站在窗前，仰着脸，一手指着窗外，嘴巴张着像在追问；扎星星发夹的女孩蹲下来与他平视，手里拿着翻开的小本子和一支笔，笑着听；奶奶坐在沙发边择豆角，笑得眯起眼；窗外晚霞把暖红的光照进来，落在旧木地板上；茶几上放着杯子和一只猫形玩偶。温暖、家常、充满童趣的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese living room at early summer dusk. A nearly two-year-old boy looks up pointing out of the window, mouth open mid-question; a braided girl crouches to his eye level with a small notebook and pen, smiling; grandma on the sofa snapping green beans, eyes crinkled in laughter; rosy sunset light through the window on old wooden floor; a warm cup and a cat plush on the tea table. Warm, homely, playful mood, no readable text. 4:3."
   },

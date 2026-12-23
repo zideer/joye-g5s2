@@ -9,9 +9,9 @@ export default {
     '六月六日，芒种。陈老师说：有芒的麦子要收，有芒的稻子要种，一年里最忙的“收种同日”。问题银行在这天头一回结息：二百一十八个问题盘点入账，取出老问题，添上新问题。子默取出“雪为什么是白的”，居然自己答出了一半。晚上奶奶在阳台花盆里种豆子，弟弟把豆埋得深一深，祖孙俩拌嘴。芒种芒种，连收带种。',
   cover: {
     src: 'images/stories/23.webp',
-    alt: '教室讲台上摆着一个贴纸条的纸盒“金库”、一个红皮账本和一沓问题纸，几个孩子围着清点；窗台上一个小花盆里刚冒出一株豆苗',
+    alt: '教室讲台上摆着一只贴着空白标签的硬纸盒，盒里塞满折好的问题纸；扎蓝格子发夹的女孩捧着翻开的红皮本子，戴圆眼镜的男孩在盒里整理纸条，穿红运动服的男孩拿着一张纸条大声念；窗台上一只小花盆里冒出一株豆苗',
     description:
-      '初夏教室的讲台：一个贴满纸条的旧纸盒敞着口，盒里塞着一沓折好的问题纸；旁边摊开一本红皮账本，一个瘦男孩拿着笔在记账，几个同学围着清点纸条；一个胖男孩举着一张纸条念；窗台上一个小花盆，泥土里冒出一株嫩绿的豆苗，窗外阳光明亮。认真、热闹又带一点仪式感的气氛。',
+      '初夏教室的讲台：一只旧纸盒敞着口，盒里塞着一沓折好的问题纸，正面是一张空白标签；扎蓝格子发夹的女孩捧着翻开的红皮本子站在一旁；戴圆眼镜的男孩俯身在盒里整理纸条；一个穿红运动服的男孩站在旁边，把自己抽到的一张纸条念出声；后面同学们排着队；窗台上一个小花盆，泥土里冒出一株嫩绿的豆苗；窗外阳光明亮。认真、热闹又带一点仪式感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom podium in early summer. An old cardboard box covered with paper slips stands open, packed with folded question papers; a red ledger lies open beside it, a thin boy writing entries, classmates around sorting slips; a chubby boy reads a slip aloud; on the windowsill a small flowerpot with a fresh green bean sprout; bright sunlight outside. Earnest, lively, slightly ceremonial mood, no readable text. 4:3."
   },

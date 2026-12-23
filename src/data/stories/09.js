@@ -9,9 +9,9 @@ export default {
     '三月二十六日，春游去科技馆。镜子迷宫里，佳宜看见四十个自己，依菡被自己的影子骗得团团转，子默对镜做鬼脸，程野转了三个弯就“找不到北”。是佳宜想起恒之的办法——手贴着一边墙走，才把大家带了出去。星空厅里，恒之讲北斗七星怎么找北极星，又扔出一个问题：黑洞吸进去的东西去哪了？程野答：被吸走的，去找新的路了。',
   cover: {
     src: 'images/stories/09.webp',
-    alt: '科技馆镜子迷宫里，几个孩子面对着无数面镜子和无数个自己的倒影，一个女孩伸手摸向镜面，一个男孩对着镜子做鬼脸；远处的星空厅入口挂着深蓝色的星空穹顶',
+    alt: '科技馆的镜子迷宫里，孩子们面对着无数面镜子和数不清的倒影，穿水手领外套的男孩伸手扶着镜面，扎星星发夹的女孩也伸手去摸，一个胖男孩对着镜子挤眉弄眼；一侧是星空厅深蓝色的穹顶入口',
     description:
-      '科技馆的镜子迷宫：无数面镜子组成曲折的通道，灯光柔和偏蓝；几个五年级孩子站在通道中央，四周是数不清的自己的倒影，一个扎羊角辫的女孩伸手摸向镜面，一个胖男孩对着镜子挤眉弄眼，一个短发女孩在速写本上画路线；远处出口透出光；背景一侧是星空厅的深蓝穹顶和点点星光；奇幻、恍惚又好奇的气氛。',
+      '科技馆的镜子迷宫：无数面镜子组成曲折的通道，灯光柔和偏蓝；几个五年级孩子站在通道中央，四周是数不清的自己的倒影，穿水手领外套的男孩伸手扶着镜面探路，扎星星发夹的女孩伸手去摸镜子，一个胖男孩对着镜子挤眉弄眼，扎双辫的女孩在画本上画下路线；远处是星空厅的深蓝穹顶和点点星光；奇幻、恍惚又好奇的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a mirror maze inside a science museum. Countless mirrors form winding passages under soft bluish light; a group of Chinese fifth-graders stand in the middle surrounded by endless reflections of themselves, a braided girl reaching toward a mirror, a chubby boy making faces at his reflection, a short-haired girl sketching a route in her notebook; light glows from a distant exit; a deep-blue star dome gallery in the background with dotted stars. Dreamy, dizzy, curious mood, no readable text. 4:3."
   },

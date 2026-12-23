@@ -9,9 +9,9 @@ export default {
     '七月四日，结业式。奖状一张张发下来，佳宜拿到一张“提问之星”；陈老师给暑假留的功课只有四个字：去看云吧。放学时小队在楼梯口道别，热浪把校门推开。傍晚，佳宜兑现半年前的承诺——带弟弟去看夏天的云。河堤上，一座云山从白变灰，镶着金边，融进晚霞；弟弟问“云到哪里去”，佳宜把答案留成了他问题本上的第一个问号。',
   cover: {
     src: 'images/stories/35.webp',
-    alt: '黄昏的河堤上，一个扎羊角辫的女孩牵着两岁的小男孩，仰头看天上巨大的积云被晚霞染成金红色，远处的城市亮起灯火',
+    alt: '黄昏的河堤上，扎星星发夹的女孩蹲在草地上，身旁两岁的小男孩伸手指着天空；一朵像刚出笼的馍一样圆鼓鼓的积云挂在晚霞里，云顶雪白，云脚灰紫，镶着金红的边；河面铺满橘色光，对岸亮起灯火',
     description:
-      '夏日黄昏的中国城市河堤：一个扎羊角辫的女孩牵着蹒跚走路的小男孩，两人仰着头；天空中一座巨大的积云被晚霞镶上金红的边，从白到灰一层层叠着；河面铺满橘色光，对岸的楼群亮起星星点点的灯；堤下有人散步，芦苇摆向一边。辽阔、温暖、一天将尽的安静和欢喜。',
+      '夏日黄昏的河堤：扎星星发夹的女孩蹲在草丛边，两手搭在膝上，笑着仰起头；身旁两岁的小男孩穿浅蓝T恤和短裤，伸出一只手指向天空，小嘴张着，一脸惊奇；天空里一朵巨大的积云顶上圆鼓鼓的，像刚出笼的馍，从雪白到灰紫一层层叠下去，云边被晚霞镶成金红色；河面铺满橘色的光，对岸的楼群亮起星星点点的灯；前景芦苇随风轻摆。辽阔、温暖、一天将尽时的安静和欢喜。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese riverside embankment at summer dusk. A braided girl holds hands with a tiny toddler, both tilted back looking up; a vast cumulus cloud tower edged in gold and rose against layers of sunset sky; the river paved with orange light, distant buildings lighting up; strollers below, reeds leaning in the breeze. Vast, warm, quiet evening joy, no readable text. 4:3."
   },

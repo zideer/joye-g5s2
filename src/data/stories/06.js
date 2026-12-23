@@ -9,9 +9,9 @@ export default {
     '三月八日，妇女节。子默在班里说他给妈妈买了花，佳宜却想起妈妈最近总是揉肩膀。晚上她和爸爸商量好：今年不送花，给妈妈“放假一小时”。爸爸拖地，佳宜擀饺子皮，弟弟负责捣乱。那一小时，妈妈把自己关在房间里。佳宜贴着门听，里面没有声音，只有翻书页的沙沙声——那是她第一次知道，妈妈也会安安静静地看书。',
   cover: {
     src: 'images/stories/06.webp',
-    alt: '三月傍晚的家里，爸爸系着围裙拖地，女孩在餐桌前擀饺子皮，小男孩抱着一根擀面杖跑，客厅角落一扇房门轻轻关着',
+    alt: '三月傍晚的家里，爸爸系着围裙拖地，水桶歪倒水流了一地，女孩在餐桌前擀饺子皮，脸上沾着面粉，一个一岁多的男孩抱着一根擀面杖；客厅角落的房门半掩着，透出暖光',
     description:
-      '三月傍晚的普通人家：爸爸系着围裙，手忙脚乱地拖地，水桶险些被撞翻；女孩站在餐桌前擀饺子皮，面粉沾在衣袖上；一岁多的小男孩抱着一根比自己胳膊还长的擀面杖满屋跑；客厅角落一扇房门轻轻关上，门缝里透出灯光；窗外天色将暗，厨房灯暖。忙乱又温暖、带点好笑的家庭气氛。',
+      '三月傍晚的普通人家：爸爸系着围裙，手忙脚乱地拖地，水桶歪倒，水淌了一地；女孩站在餐桌前擀饺子皮，面粉沾在脸颊和衣袖上；一个一岁多的小男孩抱着一根比自己胳膊还长的擀面杖；客厅角落一扇房门半掩着，门缝里透出暖光；窗外天色将暗，厨房灯暖。忙乱又温暖、带点好笑的家庭气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an ordinary Chinese home on a March evening. The father in an apron mops the floor awkwardly, a bucket nearly tipped; the girl rolls dumpling wrappers at the dining table, flour dusted on her sleeve; a toddler hugs a rolling pin almost longer than his arm and runs across the room; a door at the corner is gently closed with warm light glowing through the gap; dusk outside the window, cozy kitchen light. Bustling, warm, gently comical mood, no readable text. 4:3."
   },

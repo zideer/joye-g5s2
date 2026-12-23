@@ -9,9 +9,9 @@ export default {
     '清明假期，全家回老家。爷爷带着爸爸和我们去村后的坡上“挂青”：割草、培土，把一串白纸条挂在坟头的小树上。弟弟学着鞠躬，鞠完伸手就要供桌上的橘子和米糕。回到老屋，爷爷指着堂屋里那张八仙桌说，那是太爷爷亲手打的，桌角的刻痕是太爷爷记的日子。佳宜问：人走了以后去哪里了？爷爷说：人走进东西里去了。',
   cover: {
     src: 'images/stories/11.webp',
-    alt: '清明时节的乡村山坡上，一位老人带着一个女孩、一个爸爸和一个一岁多的男孩站在一座朴素的坟前，坟头的小树枝上挂着白色纸条，远处是青绿的麦田和老屋的灰瓦',
+    alt: '清明时节的乡村山坡上，一位白发老人握着镰刀，爸爸抱着穿红棉袄的小男孩，扎星星发夹的女孩扶着坟前的无字石碑；坟旁树枝上挂着白色纸条，远处是青绿的麦田、油菜花和灰瓦老屋',
     description:
-      '清明午后的乡村坡地：一座朴素的土坟，坟头一棵小树枝上挂着几串白色纸条，轻轻飘动；一位穿深色外套的老人拄着镰刀站着，一个扎羊角辫的女孩扶着坟前的石碑，一个男人抱着一个一岁多的男孩；坟前摆着橘子、米糕和一小杯酒；远处是青绿的麦田、油菜花的残黄和灰瓦老屋的屋顶；天空青灰，草木新绿。清冷、安静、带着庄重与暖意交织的气氛。',
+      '清明午后的乡村坡地：一座朴素的坟，坟旁小树枝上挂着几串白色纸条，轻轻飘动；一位穿深色外套的白发老人握着镰刀站着，爸爸抱着穿红色棉袄的小男孩，扎星星发夹的女孩站在坟前的石碑旁；坟前摆着橘子、米糕和一小杯酒；远处是青绿的麦田、金黄的油菜花和灰瓦老屋的屋顶；天空青灰，草木新绿。清冷、安静、带着庄重与暖意交织的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a rural hillside cemetery in China during Qingming festival. A modest earthen grave with white paper strips hanging from a small tree branch, fluttering gently; an old man in dark coat leaning on a sickle, a braided girl standing by the stone tablet, a father holding a toddler boy; offerings of oranges, rice cakes and a small cup on the grave; beyond, green wheat fields, fading rapeseed yellow, grey-tiled old house roofs; pale grey-blue sky, fresh green. Quiet, solemn yet tender mood, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '二月二十四日，晚上八点，妈妈的职称评审结果出来了：通过。奶奶连夜做了一碗打卤面，爸爸开了一瓶汽水，弟弟学会了说“好”。妈妈把钱包里那张旧卡片拿出来看了很久——那是两年前佳宜画的“考试加油”。睡前，妈妈告诉佳宜，她小时候最想问的问题是“我什么时候能有一张自己的书桌”。',
   cover: {
     src: 'images/stories/04.webp',
-    alt: '二月的夜晚，厨房灯下奶奶在擀面，妈妈捧着手机站在灶台边笑出眼泪，女孩站在门口看着这一幕',
+    alt: '二月的夜晚，厨房灯下奶奶在擀面，妈妈捧着手机站在灶台边笑出眼泪，爸爸正在拧开一瓶汽水，围着围巾的女孩站在门口看着这一幕',
     description:
-      '冬末夜晚的普通人家厨房：暖黄灯光下，奶奶在案板前擀面，案板上撒着薄薄的面粉；妈妈站在灶台边，一手举着手机，一手捂着脸笑，眼角有泪；女孩停在门口，围巾还没摘；餐桌上摆着碗筷和一瓶汽水；窗外楼道灯昏黄。温暖、喜极而泣、烟火气的氛围。',
+      '冬末夜晚的普通人家厨房：暖黄灯光下，奶奶在案板前擀面，案板上撒着薄薄的面粉；妈妈站在灶台边，一手举着手机，一手捂着脸笑，眼角有泪；爸爸站在桌边，正拧开一瓶没有标签的玻璃瓶汽水；围着围巾的女孩停在门口看着这一切；餐桌上摆着碗筷；窗外楼道灯昏黄。温暖、喜极而泣、烟火气的氛围。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an ordinary Chinese family kitchen on a late winter night. Under a warm yellow lamp, grandma rolls dough on a floured board; the mother stands by the stove holding a phone, the other hand covering her face, laughing with tears in her eyes; the girl pauses at the doorway, scarf still on; bowls, chopsticks and a bottle of soda on the dining table; dim hallway light outside. Warm, tearfully joyful, homely mood, no readable text. 4:3."
   },

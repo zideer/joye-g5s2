@@ -9,9 +9,9 @@ export default {
     '四月二十八日，春季运动会。子默从小被叫“包子”，最怕体育课跑步。这次他报了实心球：扭腰、蹬地、送球，球在空中划出一道很沉的弧线，落在九米二的线上——年级第一。他站在场地中央，先是发呆，后来眼泪掉了下来。佳宜自己跑四百米，跑得腿发软，第五名。晚上弟弟把“奖”字贴在自己额头上满屋跑。陈老师说：运动会不是比谁快，是让人重新认识自己的身体。',
   cover: {
     src: 'images/stories/16.webp',
-    alt: '春季运动会的操场上，一个胖男孩双手举着实心球正要投掷，脸涨得通红，周围同学在警戒线外挥手加油；远处跑道上彩旗和横幅，观众席坐满学生',
+    alt: '春季运动会的操场上，一个胖男孩侧身蓄力，把一颗深灰色实心球举在脑后，脸涨得红红的；警戒线外，扎星星发夹的女孩双手拢在嘴边大喊，戴圆眼镜的男孩高举双手加油；沙坑里插着一面小白旗，看台上彩旗飘扬',
     description:
-      '春日小学操场：场地中央，一个胖男孩躬身蓄力，双手把一颗深灰色实心球举到脑后，脸涨得通红，校服袖子挽到手肘；他脚边是一条白色的投掷线，远处沙地上插着一面小旗标着成绩；警戒线外，同学们举着手喊加油，一个扎羊角辫的女孩喊得最起劲；背景是彩旗、红色横幅和坐满学生的看台；春日阳光明亮。热烈、紧张、带一点催泪气氛。',
+      '春日小学操场：场地中央，一个胖男孩侧身蓄力，把一颗深灰色实心球举在脑后，脸涨得通红，袖子挽到手肘；他脚边是一条白色的投掷线，沙坑里插着一面小白旗；警戒线外，扎星星发夹的女孩双手拢在嘴边喊加油，戴圆眼镜的男孩高举双手蹦着；远处是一排彩旗、无字的红横幅和坐满学生的看台；春日阳光明亮。热烈、紧张、令人动容的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school sports day in spring. At the center of a field, a chubby boy coils to throw a heavy medicine ball held behind his head, face flushed, sleeves rolled up; a white throwing line at his feet, a small flag marking distance in the sand; behind a rope, classmates cheer with raised hands, a braided girl shouting loudest; colorful flags, a red banner, packed student stands in the background; bright spring sunlight. Passionate, tense, slightly tear-jerking mood, no readable text. 4:3."
   },

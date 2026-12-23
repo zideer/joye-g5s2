@@ -8,19 +8,22 @@ const outputRoot = path.join(root, 'public', 'images');
 
 const storyIds = Array.from({ length: 35 }, (_, index) => String(index + 1).padStart(2, '0'));
 const scenes = [
-  'home',
-  'school-gate',
-  'classroom',
+  'baby-crib',
+  'bottle-opening',
   'camphor-tree',
-  'grandma-window',
-  'piano-corner',
-  'kitchen',
-  'spring-window'
+  'camphor-window',
+  'clover-still-life',
+  'play-mat',
+  'question-bank-box',
+  'raised-hand',
+  'spring-shadow',
+  'summer-clouds',
+  'summer-shadow'
 ];
 
 const targets = [
   { source: 'hero-home.png', output: 'hero/hero.webp', width: 1792, height: 1024 },
-  ...['joye', 'hengzhi', 'yihan', 'zimo', 'qinghe'].map((id) => ({
+  ...['joye', 'hengzhi', 'yihan', 'zimo', 'chengye', 'qinghe', 'dad'].map((id) => ({
     source: `character-${id}.png`,
     output: `characters/${id}.webp`,
     width: 900,
@@ -49,7 +52,7 @@ const targets = [
 const cropBottom = async (input, width, height) => {
   const image = sharp(input);
   const meta = await image.metadata();
-  const cropHeight = Math.max(1, Math.round(meta.height * 0.975));
+  const cropHeight = Math.max(1, Math.round(meta.height * 0.94));
   return sharp(input)
     .extract({ left: 0, top: 0, width: meta.width, height: cropHeight })
     .resize(width, height, { fit: 'cover', position: 'attention' })
@@ -60,6 +63,7 @@ await fs.mkdir(outputRoot, { recursive: true });
 
 const missing = [];
 const converted = [];
+const reused = [];
 
 for (const target of targets) {
   const source = path.join(sourceDir, target.source);
@@ -67,7 +71,12 @@ for (const target of targets) {
   try {
     await fs.access(source);
   } catch {
-    missing.push(target.source);
+    try {
+      await fs.access(output);
+      reused.push(target.output);
+    } catch {
+      missing.push(target.source);
+    }
     continue;
   }
   await fs.mkdir(path.dirname(output), { recursive: true });
@@ -80,6 +89,12 @@ for (const target of targets) {
 console.log(`已转换 ${converted.length} / ${targets.length} 张插画为 WebP。`);
 for (const item of converted) {
   console.log(`  ${item.output.padEnd(36, ' ')} ${String(item.kb).padStart(5, ' ')} KB`);
+}
+if (reused.length) {
+  console.log(`
+复用已有输出 ${reused.length} 张：`);
+  for (const item of reused) console.log(`  ${item}`);
+  console.log('');
 }
 if (missing.length) {
   console.log(`\n缺少原始图片 ${missing.length} 张：`);

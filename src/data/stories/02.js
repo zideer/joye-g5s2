@@ -9,9 +9,9 @@ export default {
     '二月十四日，星期五，问题库第一次开盒。早自习前，子默在黑板的右半边偷偷写下“答案”两个字。陈老师看见了，没擦，只是在“答案”旁边画了一个大大的问号，又添了一行小字：答案是下一个问题的题目。一整天，黑板左半边是问题，右半边是“半个答案”。放学时，子默给每个人发了一颗“友谊糖”。',
   cover: {
     src: 'images/stories/02.webp',
-    alt: '二月教室的黑板，左半边写着问题，右半边写着答案和一个大问号，讲台上摆着一只铁盒和一捧水果糖',
+    alt: '二月教室的黑板前，穿红运动服的男孩用粉笔在黑板上画着虚线和问号，老师站在一旁指着黑板；讲台上摆着一只旧铁盒和一捧水果糖',
     description:
-      '早春的教室黑板：左半边粉笔字整齐，右半边两个大字旁边画着一个大大的问号，字迹一工整一潦草，看得出是两个人写的；讲台上放着一只旧铁盒和一捧彩色水果糖；窗外的樟树刚冒芽，晨光落在黑板槽的粉笔灰上。安静、带一点小小的调皮与郑重的气氛。',
+      '早春的教室黑板：左半边是一列列粉笔虚线和短划，右半边是一团潦草的涂画和一个大大的问号；一个男孩举着粉笔站在黑板前，老师站在旁边笑着指点；讲台上放着一只旧铁盒和一捧彩色水果糖；窗外的樟树刚冒芽，晨光落在粉笔槽的粉笔灰上。安静、带一点小小的调皮与郑重的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom blackboard in early spring. The left half has neat chalk writing, the right half has two big scrawled characters beside a large hand-drawn question mark; an old tin box and a handful of colorful fruit candies on the desk; through the window a camphor tree just budding, morning light falling on chalk dust in the tray. Quiet, slightly mischievous yet earnest mood, no readable text. 4:3."
   },

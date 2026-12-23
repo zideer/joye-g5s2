@@ -9,9 +9,9 @@ export default {
     '五月，一则传闻在年级里传开：程野是“打架被开除”才转学的。传闻越传越走样，添油加醋。小队决定不替程野下结论，可佳宜还是忍不住去问了他。程野沉默两天，在放学的操场上讲了实话：老学校里有高年级欺负女生，他推了对方一把，对方摔破了膝盖，学校要处分，爸妈决定搬家换个环境。他说：“换作你们，会不会也推那一把？”五月十五日，小队把这句话带回了班里。',
   cover: {
     src: 'images/stories/19.webp',
-    alt: '放学后的操场看台上，一个瘦高的男孩坐着讲事情，扎羊角辫的女孩和三个同学围坐在旁边听，夕阳把所有人的影子拉长在跑道上',
+    alt: '傍晚的操场看台上，穿水手领外套的瘦高男孩坐在台阶上认真地讲着什么，扎星星发夹的女孩、戴圆眼镜的男孩、扎双辫的女孩和穿红运动服的男孩围坐在旁边听，夕阳把天边染成橙红',
     description:
-      '傍晚的小学操场看台：一个瘦高的男孩坐在水泥台阶上，双手抱着膝盖，神情认真又平静；扎羊角辫的女孩和三个同学围坐一旁，安静地听；夕阳从侧面照来，把人和栏杆的影子长长地铺在跑道上；远处空荡荡的球场，一只篮球搁在篮架下；天际橙红。安静、信任、带一点沉重的气氛。',
+      '傍晚的小学操场看台：一个穿水手领外套的瘦高男孩坐在水泥台阶上，双手交握，神情认真又平静；扎星星发夹的女孩、戴圆眼镜的男孩、扎双辫的女孩和穿红运动服的胖男孩依次坐在他身旁，安静地听；夕阳从侧面照来，把影子铺在台阶上；远处的球场空荡荡，一只篮球搁在篮架下；天际橙红。安静、信任、带一点郑重的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school playground grandstand at dusk. A tall thin boy sits on concrete steps hugging his knees, speaking with a calm earnest face; a braided girl and three classmates sit around listening quietly; low sunset light stretches their shadows long across the track; an empty court beyond, a basketball left under the hoop; orange-red sky. Quiet, trusting, slightly heavy mood, no readable text. 4:3."
   },

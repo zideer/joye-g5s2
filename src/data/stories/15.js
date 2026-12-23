@@ -9,9 +9,9 @@ export default {
     '四月二十三日，世界读书日，学校图书馆办“盲盒借书”：书用牛皮纸包着，只贴一句书里的话。佳宜抽到的那包上只贴两个字：“为什么？”拆开是一本旧版《十万个为什么》，扉页上写着“给爱问问题的孩子——1998 年春”。书后的借书卡上，一排排陌生名字排着队，最后一个格子刚好是她。晚上弟弟把绘本倒过来，一本正经地“读”给她听。',
   cover: {
     src: 'images/stories/15.webp',
-    alt: '图书馆里，一个扎羊角辫的女孩捧着一本牛皮纸包着的旧书，翻到书后的借书卡，旁边几个同学也各自拆着自己的书；窗外春光明亮，书架上排满书',
+    alt: '图书馆里，扎星星发夹的女孩捧着一本牛皮纸包角的旧书，低头看封底贴着的一张空白借书卡；一个胖男孩笑着举起包着牛皮纸的书，穿水手领外套的男孩安静地翻着一本厚书',
     description:
-      '小学图书馆的午后：一个扎羊角辫的女孩双手捧着一本旧书，书封还留着牛皮纸的一角，她正低头看粘在封底的借书卡，卡片上是一排排手写和盖章的名字；周围几个同学也在拆各自的“盲盒书”——一个胖男孩举着一本书笑，一个短发男孩研究一本厚书；长桌上摆着剪刀、牛皮纸和麻绳；窗外春光落在书架上。安静、惊喜、带着时间感的气氛。',
+      '小学图书馆的午后：扎星星发夹的女孩双手捧着一本旧书，书封还留着牛皮纸的一角，她低头看着粘在封底的借书卡，卡片上只有淡淡的横线和一个模糊的圆印章；一个胖男孩笑着举起一本牛皮纸包着的书；穿水手领外套的男孩安静地翻一本厚书；木桌上摆着剪刀、牛皮纸和麻线团；窗外春光落在书架上。安静、惊喜、带着时间感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school library in spring afternoon. A braided girl holds an old book in both hands, one corner still in kraft paper, reading the lending card pasted at the back covered with rows of handwritten names and date stamps; classmates around unwrap their own paper-wrapped books — a chubby boy laughing with a book raised, a short-haired boy studying a thick volume; a long table with scissors, kraft paper and twine; spring light on bookshelves. Quiet, delighted, faintly timeless mood, no readable text. 4:3."
   },

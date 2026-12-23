@@ -9,9 +9,9 @@ export default {
     '六月三十日，期末考。这一回佳宜没有熬夜，把错题本合上，早早睡了。最后一场数学，卷子发下来，她发现一道题的印刷模糊，少了一个条件。她想起爸爸说的“话是练出来的”，把手举了起来——那只举了一半又放下过无数次的手，这一次举稳了。监考老师核对后补了条件，全班都改了题。原来举手这件事，真是练出来的。',
   cover: {
     src: 'images/stories/31.webp',
-    alt: '安静的考场里，一个扎羊角辫的女孩坐在座位上高高举起一只手，监考老师弯腰走过去看她的卷子；其他学生低头答题，窗外的树影落在课桌上',
+    alt: '安静的考场里，扎星星发夹的女孩坐在座位上高高举起右手，神情有点紧张又坚定；戴眼镜、穿浅灰开衫的老师从过道那头俯身走来；戴圆眼镜的男孩和扎双辫的女孩也从卷子上抬起头',
     description:
-      '六月末的考场：一间安静的小学教室，课桌错开摆放，学生们低头答卷；一个扎羊角辫的女孩把右手高高举起来，手臂笔直，表情有点紧张但坚定；一位监考老师弯腰走向她，低头看她桌上的卷子；窗外浓绿的树影和蝉鸣般的光线落在课桌上；黑板一角写着考试科目和时间。安静、紧张、带着一点勇敢的气氛。',
+      '六月末的考场：一间安静明亮的小学教室，黑板上干干净净；扎星星发夹的女孩坐在课桌前，把右手笔直地举起来，眉头微蹙，紧张却坚定，桌上的卷子写着一行行淡淡的铅笔线；过道那头，一位戴眼镜、盘着低发髻、穿浅灰开衫的女老师微微俯身朝她走来；后排戴圆眼镜的男孩和扎双辫的女孩抬起头望过去；窗外浓绿的树影和强烈的阳光落在课桌上。安静、紧张、带着一点勇敢的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a quiet Chinese exam classroom in late June. Desks spaced apart, students heads down writing; a braided girl raises her right hand high, arm straight, expression nervous but determined; an invigilator bends toward her desk looking at the paper; deep green shade and bright light through the window on desks; exam subject and time chalked at a corner of the blackboard. Quiet, tense, quietly brave mood, no readable text. 4:3."
   },

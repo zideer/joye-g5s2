@@ -9,9 +9,9 @@ export default {
     '六月二十四日，下午班会课，陈老师打开柜子，取出封存半年的玻璃瓶。四十封信，一张一张分回手里。佳宜翻开自己十二月三十一日写的那张：你还在问问题吗？弟弟现在会说什么了？那些一起的人，还在吗？三个问题，她一条一条答下去。放学的铃响之前，陈老师也念了一封：她自己也写了一封，投进了瓶子。空瓶子被擦干净，放回柜子最高层——装下一个。',
   cover: {
     src: 'images/stories/29.webp',
-    alt: '教室里，女老师站在讲台边拧开一只封着胶带的玻璃瓶，取出折叠的信纸递给排队的学生；一个扎羊角辫的女孩捧着刚展开的信纸，表情又惊讶又安静；阳光把窗格影子投在课桌上',
+    alt: '教室里，扎星星发夹的女孩捧着展开的信纸低头读着，扎蓝格子发夹的女孩也拿着字条微笑，穿红运动服的男孩举着信纸大声念；讲台上放着一只贴着标签的玻璃罐，窗格光影落在课桌上',
     description:
-      '初夏午后的教室：女老师站在讲台边，拧开一只贴过胶带的玻璃瓶，从瓶口取出一张张折成方块的信纸，递给排队走来的学生；一个扎羊角辫的女孩站在最前，捧着展开的信纸低头读，神情又明亮又安静；教室里其他同学各自读信，有人笑，有人抿嘴；黑板上写着半行被擦掉的字；窗外树影浓绿，阳光把窗格投在课桌上。安静、郑重、微微颤动着的暖气氛。',
+      '初夏午后的教室：扎星星发夹的女孩坐在课桌前，双手捧着展开的信纸低头读着，神情又明亮又安静；后面，扎蓝格子发夹的女孩捧着字条微笑，穿红运动服的胖男孩干脆站起来，举着信纸大声念，眉毛扬得高高的；讲台上放着一只贴着标签的干净玻璃瓶，瓶口系着麻线；黑板上只有被擦过的粉笔痕；窗外树影浓绿，阳光把窗格投在课桌上。安静、郑重、微微颤动着的暖气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom on a summer afternoon. A female teacher stands by the podium twisting open a taped glass bottle, drawing folded square notes from its mouth, handing them to students filing past; at the front, a braided girl holds her unfolded letter reading, expression bright and quiet; classmates reading their own, some laughing, some pressing lips; half-erased chalk line on the blackboard; deep green tree shadows and window-grid light on desks. Quiet, solemn, gently trembling warmth, no readable text. 4:3."
   },

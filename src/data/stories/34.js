@@ -9,9 +9,9 @@ export default {
     '七月三日，这学期最后一节提问课。陈老师把讲台让出来：每人写一个问题投进盒子，抽中的人上台主持。佳宜抽到的是——“问题，有没有问完的一天？”她站在讲台上，听着同学一个一个回答：恒之、子默、依菡、清和、程野。最后她自己给了答案：问题不用问完，问完的那天，人就停下来了。陈老师坐在最后一排，把这句话记进了本子。',
   cover: {
     src: 'images/stories/34.webp',
-    alt: '教室里，一个扎羊角辫的女孩站在讲台上主持讨论，手里捏着一张问题纸条，台下同学们举着手；女老师坐在教室最后一排的空位上，笑着记录',
+    alt: '教室里，扎星星发夹的女孩站在讲台前，捧着一张画着问号的纸条认真地念；台下，穿红运动服的胖男孩把手举得最高，扎双辫的女孩也高高举手；女老师坐在教室后排的空位上，笑着往本子上记',
     description:
-      '学期末的教室：一个扎羊角辫的女孩站在讲台前，手里捏着一张展开的纸条，神情认真又有点紧张；台下同学们纷纷举手，一个胖男孩举得最高；一位女老师坐在最后一排一个空座位上，膝盖上摊着本子，微笑记录；黑板上一行粉笔大字被阳光照亮；窗外绿树和蝉鸣般的强光。温暖、郑重、带着仪式感的气氛。',
+      '学期末的教室：扎星星发夹的女孩站在讲台前，双手捧着一张展开的纸条，纸条上画着一个大大的问号，她神情认真又有点紧张；前排两个同学背对着画面举起手，穿红运动服的胖男孩把胳膊伸得最高，扎双辫的女孩也举着手；教室后排的空位上，一位穿浅绿衬衫的女老师膝上摊着本子，笑着记录；黑板上只画着几个粉笔问号；窗外绿树和强烈的夏日阳光。温暖、郑重、带着仪式感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom at semester's end. A braided girl stands at the podium holding an unfolded slip of paper, earnest and slightly nervous; classmates raise hands, a chubby boy's highest; a female teacher sits in an empty back-row seat, notebook on knees, smiling and writing; a line of large chalk writing lit by sun; green trees and strong summer light outside. Warm, solemn, ceremonial mood, no readable text. 4:3."
   },

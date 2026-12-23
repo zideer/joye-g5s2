@@ -60,7 +60,7 @@ export const footer = () => `
         <span class="site-footer__mark">${icon('logo')}</span>
         <div>
           <strong>佳宜时光</strong>
-          <p>${site.grade}的七岁女孩，和她的 ${site.storyCount} 个小故事。</p>
+          <p>${site.grade}的十岁女孩，和她的 ${site.storyCount} 个小故事。</p>
         </div>
       </div>
 

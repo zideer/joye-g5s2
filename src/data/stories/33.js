@@ -9,9 +9,9 @@ export default {
     '七月二日，期末大扫除。擦玻璃、卸窗帘、倒粉笔灰、清柜子。半年的失物从柜底翻出来：三把尺子、五块橡皮、一只袜子。问题银行的纸盒被清空，移交给下学期。佳宜把半年攒下的粉笔头装进铁盒带回了家，弟弟拿它在院子里画了一座“姐姐的学校”。最后一桶脏水泼进下水道，子默说这是“这学期最后的水”。',
   cover: {
     src: 'images/stories/33.webp',
-    alt: '教室里大扫除，桌椅堆在一角，一个男孩踩着凳子擦窗户，一个女孩蹲着擦黑板槽收集粉笔头进铁盒，另一个男孩抱着一堆失物；水桶和抹布放在地上，阳光下尘埃飞舞',
+    alt: '期末大扫除的教室里，戴圆眼镜的男孩踩着椅子擦窗户，玻璃上擦出一道明亮的弧；扎星星发夹的女孩蹲在讲台边，把彩色的粉笔头一颗颗捡进小铁盒；胖男孩抱着一堆失物，里面还挂着一只白袜子；地上放着水桶和抹布',
     description:
-      '期末大扫除的教室：桌椅堆在教室一角，一个男孩踩在椅子上擦门窗玻璃，玻璃被擦出一道明亮的弧；一个扎羊角辫的女孩蹲在讲台边，把五颜六色的粉笔头一颗颗捡进一个小铁盒；一个胖男孩抱着一堆失物——尺子、橡皮、一只手套；地上放着水桶、抹布，阳光从擦干净的窗户照进来，空气里尘埃飞舞成金屑。忙碌、明亮、带一点舍不得的气氛。',
+      '期末大扫除的教室：一个戴圆眼镜的男孩站在椅子上擦窗玻璃，擦过的地方透出一道明亮的弧光；讲台边，扎星星发夹的女孩蹲在地上，把五颜六色的粉笔头一颗颗捡进一个小铁盒；一个胖男孩抱着一堆失物——本子、尺子、橡皮和一只白袜子——笑得有点不好意思；地上放着水桶和抹布，阳光从擦干净的窗户照进来，空气里尘埃飞舞成金屑。忙碌、明亮、带一点舍不得的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom during end-of-term cleaning. Desks stacked in a corner; a boy on a chair wipes window glass, a bright arc where it's cleaned; a braided girl crouches by the podium collecting colorful chalk stubs into a small tin box; a chubby boy hugs a pile of lost-and-found items — rulers, erasers, one glove; buckets and rags on the floor, sunlight streaming through the clean window, dust motes glittering like gold. Busy, bright, faintly wistful mood, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '三月十二日，植树节。学校给校园里的树挂牌，五（3）班分到操场边那棵大樟树。恒之量了胸径，算了半天，报出一个数字：约二百八十岁。依菡设计了木牌，正面写树名，背面写一句话。挂牌那天风很大，绳子系了三遍才系牢。佳宜站在树下抬头看，忽然想到一个问题：树知道有人给它挂了牌吗？',
   cover: {
     src: 'images/stories/07.webp',
-    alt: '三月中午的操场上，四个孩子围着一棵大樟树，一个男孩举着木牌，一个女孩踮脚系绳子，树皮上贴着一张小木牌',
+    alt: '三月中午的操场上，几个孩子围着一棵大樟树，一个戴圆眼镜的男孩举着一块画着一片叶子的小木牌，扎星星发夹的女孩踮起脚去够树枝，另一个男孩扶着梯子',
     description:
-      '三月中午的小学操场：一棵巨大的老樟树占据画面中央，树皮粗糙，枝头新叶嫩绿；一个戴圆框眼镜的男孩举着一块小木牌，一个女孩踮起脚，用麻绳往树干上系；另一个男孩扶着梯子，一个安静的男孩蹲在地上捡落叶；操场跑道和教学楼在远处，春风把孩子们的红领巾吹起。明朗、春日、郑重又愉快的气氛。',
+      '三月中午的小学操场：一棵巨大的老樟树占据画面中央，树皮粗糙，枝头新叶嫩绿；一个戴圆框眼镜的男孩举着一块小木牌，牌上只画着一片叶子；扎星星发夹的女孩踮起脚，把麻绳往树枝上系，穿淡紫开衫的女孩拿着绳团；一个男孩扶着梯子；操场跑道和教学楼在远处，春风轻拂。明朗、春日、郑重又愉快的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school playground in March. A huge old camphor tree dominates the frame, rough bark and fresh green leaves; a boy with round glasses holds up a small wooden sign while a girl on tiptoe ties it to the trunk with hemp rope; another boy steadies a ladder, a quiet boy squats gathering fallen leaves; a running track and school building in the distance, spring wind lifting red scarves. Bright, springtime, earnest and cheerful mood, no readable text. 4:3."
   },

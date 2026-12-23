@@ -9,9 +9,9 @@ export default {
     '六月一日，儿童节，也是弟弟于清华的两岁生日。学校上午游园会，下午放假。家里为弟弟过生日：奶奶做长寿面，妈妈讲两年前那个下雨的凌晨。吹蜡烛的时候，弟弟伸出两根手指想比“二”，比了半天比不出来，最后举出了三根。佳宜送给弟弟一个本子——这半年她替他记下的五十三个“为什么”。蜡烛最后是姐姐帮着吹的，奶油抹了佳宜一脸。',
   cover: {
     src: 'images/stories/22.webp',
-    alt: '家中餐桌上的两岁生日会，一个小男孩坐在高脚椅上对着插着两根蜡烛的小蛋糕鼓起腮帮，扎羊角辫的女孩在旁边笑着护住蜡烛，奶奶和爸爸妈妈围在桌边',
+    alt: '家中餐桌上的两岁生日会，一个穿浅蓝色小鸭子上衣的男孩坐在桌前，对着插着小蜡烛的蛋糕鼓起腮帮；扎星星发夹的女孩在一旁伸手护着烛火，爸爸拿着礼物本子，妈妈和奶奶围在桌边笑；墙上飘着气球',
     description:
-      '家庭餐桌上的两岁生日：一个小蛋糕上插着两根蜡烛，火光映着一个快两岁男孩圆圆的脸，他鼓着腮帮正在吹，嘴边沾着一点奶油；扎羊角辫的女孩俯身护着蜡烛，笑得眉眼弯弯；奶奶、妈妈和爸爸围着桌子，烛光和吊灯的光交叠；桌上摆着一碗长寿面、一个礼物本子和几个碗；墙上挂着气球。温暖、欢腾、很有人气的气氛。',
+      '家庭餐桌上的两岁生日：一个小蛋糕上插着点燃的小蜡烛和草莓，烛光映着两岁男孩圆圆的脸，他鼓着腮帮正在吹，嘴边沾着一点奶油；扎星星发夹的女孩俯身伸手护着烛火；爸爸穿着蓝色连帽衫，手里拿着一本礼物本子；妈妈穿着米色开衫，奶奶系着花围裙，两人都笑得合不拢嘴；桌上摆着一碗长寿面、一个包好的礼物和几个小碗；墙上飘着五颜六色的气球。温暖、欢腾、很有人气的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese family birthday at the dining table. A small cake with two lit candles glows before a nearly two-year-old boy in a high chair puffing his cheeks to blow, a dab of cream on his lip; a braided girl leans in shielding the candles, smiling; grandma, mother and father gather around; a bowl of long noodles, a notebook gift and bowls on the table; balloons on the wall; candlelight mixed with pendant light. Warm, merry, full-of-life mood, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '母亲节前，小队讨论送什么礼物。佳宜却发现妈妈每天等全家睡了，才在小餐桌上摊开一本厚厚的书，台灯上搭着毛巾——她在准备高级职称考试，报名截止五月二十日。五月十一日，妈妈收到两份礼物：弟弟按满手印的画，和佳宜用压岁钱买的一盏护眼台灯，条子上写“妈妈，你也去当学生吧”。那晚，餐桌旁两盏台灯并排亮着。',
   cover: {
     src: 'images/stories/18.webp',
-    alt: '夜晚的家中，一位妈妈坐在小餐桌旁看书，桌上是一盏新的护眼台灯，旁边扎羊角辫的女孩也在写作业，两盏灯的光挨在一起；桌角贴着一张孩子画的画',
+    alt: '夜晚的家中，盘着低发髻的妈妈坐在小餐桌旁看书，桌上亮着一盏新的台灯，另一头扎星星发夹的女孩托着腮写作业，桌角贴着一张印着手印和涂鸦的儿童画',
     description:
-      '安静的夜晚：一张小餐桌，一位短发母亲捧着厚厚的书，神情专注，桌上一盏崭新的护眼台灯洒下柔白的光；桌子另一头，扎羊角辫的女孩也在写作业，她的小台灯和妈妈的灯并排亮着，两团光挨在一起；桌边贴着一张儿童画，上面是一个歪歪扭扭的手印和一团彩色的圈；背景是客厅，窗外的夜很静。温暖、安静、带一点心疼与希望的气氛。',
+      '安静的夜晚：一张小餐桌，盘着低发髻、穿米色开衫的母亲捧着厚厚的书低头看，桌上一盏崭新的白色台灯洒下柔暖的光；桌子另一头，扎星星发夹的女孩托着腮，一手握着笔写作业，台灯的光落在两人的书本之间；桌角贴着、摊着一张儿童画，上面有一个手印和几团彩色的线条；桌上放着一杯水和文具盒；背景是沙发和夜色沉沉的窗。温暖、安静、带一点心疼与希望的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a quiet Chinese home at night. A short-haired mother reads a thick book at a small dining table under a brand-new white LED desk lamp; at the other end of the table, a braided girl does homework, her own small lamp glowing beside the mother's, the two pools of light touching; a child's drawing taped at the table edge with a handprint and squiggly colorful circles; calm living room, quiet night outside the window. Warm, tender, quietly hopeful mood, no readable text. 4:3."
   },

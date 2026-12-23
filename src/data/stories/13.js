@@ -9,9 +9,9 @@ export default {
     '四月十四日，期中考试。考前一晚佳宜翻来覆去睡不着，把错题本又背了一遍。第二天走廊上，考完一门对一门：子默和人对答案，对错一道就哀嚎一声。语文作文题是《我学会的一件小事》，佳宜写了“我还不敢举手”。考完最后一门，她忍住了没去对答案，只把错的那道题抄进错题本——陈老师说：错题不是罪名，是路标。',
   cover: {
     src: 'images/stories/13.webp',
-    alt: '期中考试后的走廊上，几个孩子围在一起对答案，有的抓头发有的捂脸；远处一个扎羊角辫的女孩抱着文具袋独自走开，靠着窗台看操场',
+    alt: '期中考试后的走廊上，几个孩子摊着一张草稿纸对答案，一个胖男孩抓着头发一脸懊恼，戴圆眼镜的男孩指着纸面；靠窗那一头，扎星星发夹的女孩抱着文具袋独自走开',
     description:
-      '四月午后的教学楼走廊：几个五年级孩子凑在一起，摊开一张草稿纸对答案，一个胖男孩抓着头发一脸懊恼，一个男孩手指点着纸面讲解；阳光透过走廊的窗子斜进来；远处，一个扎羊角辫的女孩抱着文具袋独自往楼道另一头走，靠着窗台望向操场，神情安静；墙上的班级牌微微反光。热闹与安静各占一半、带一点释然的气氛。',
+      '四月午后的教学楼走廊：几个五年级孩子凑在一起，摊开一张草稿纸对答案，一个胖男孩抓着头发一脸懊恼，戴圆眼镜的男孩手指点着纸面讲解；阳光透过走廊的窗子斜进来；走廊另一头，扎星星发夹的女孩抱着文具袋独自走向窗边，神情安静；热闹与安静各占一半、带一点释然的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a school corridor in April afternoon light. Several Chinese fifth-graders huddle around a draft paper comparing answers, a chubby boy clutching his hair in dismay, another boy pointing at the paper explaining; sunlight slanting through corridor windows; farther down, a braided girl holding a pencil case walks away alone and pauses by the window looking at the playground, calm expression. Half lively, half quiet, slightly relieved mood, no readable text. 4:3."
   },

@@ -171,15 +171,17 @@ joye-g5s2/
 
 ### 插画
 
-插画暂未生成，页面图片统一回退到 `public/images/placeholder.svg`。
+本册 59 张插图已全部补齐：首页主视觉 1 张、章节封面 5 张、人物立绘 7 张、故事插画 35 张、场景插画 11 张。
 
 图片统一存放于 `public/images/`，原始 PNG 放入 `raw-images/generated/` 后运行 `npm run images`，由 Sharp 按用途裁切压缩为 WebP：
 
 - 首页主视觉：`hero/hero.webp`（1792×1024）
-- 章节封面：`chapters/chapter-N.webp`（1536×1024）
-- 人物立绘：`characters/*.webp`（900×1200）
-- 故事插画：`stories/NN.webp`（1024×768）
-- 场景 / 装饰插画：`scenes/*.webp`、`decorations/*.webp`（1024×768）
+- 章节封面：`chapters/chapter-1.webp` — `chapter-5.webp`（1536×1024）
+- 人物立绘：`characters/{joye,hengzhi,yihan,zimo,chengye,qinghe,dad}.webp`（900×1200，沿用 G5-S1）
+- 故事插画：`stories/01.webp` — `stories/35.webp`（1024×768）
+- 场景插画：`scenes/{baby-crib,bottle-opening,camphor-window,play-mat,question-bank-box,raised-hand,spring-shadow,summer-clouds,summer-shadow}.webp`（1024×768，新生成）与 `scenes/{camphor-tree,clover-still-life}.webp`（沿用 G5-S1）
+
+若某张图片缺失，页面会自动回退到 `public/images/placeholder.svg`。
 
 ### 网站截图
 
@@ -198,7 +200,7 @@ joye-g5s2/
 
 ## 原创与版权说明
 
-- 本项目的 35 篇故事与人物设定均为《佳宜时光 · Joye's Golden Times》原创内容；插画（如已生成）使用 AI 图像生成工具制作，并统一裁切压缩为 WebP，不含运行时外链图片。
+- 本项目的 35 篇故事与人物设定均为《佳宜时光 · Joye's Golden Times》原创内容；插画使用 AI 图像生成工具制作，并统一裁切压缩为 WebP，不含运行时外链图片。
 - 本项目未复制任何现有出版物的文字、人物、情节或插画；故事中出现的品牌、作品名称仅作为日常生活的真实语汇，不包含相关形象、标志或官方美术。
 - 除设定中明确要求的机构与职业外，未使用真实学校、真实人物或真实品牌。
 - 本项目不收集、不上传任何个人信息；收藏、已读与字号仅保存在访问者本机的 LocalStorage 中。

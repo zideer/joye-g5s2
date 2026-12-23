@@ -35,7 +35,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜背着书包站在北楼四层的窗边，窗外是一棵枝叶浓密的大樟树和初夏的天空，阳光落在窗台上" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜背着书包站在北楼四层的窗边望着窗外，一棵枝叶浓密的大樟树遮住了半个天空，窗台上摊着问题本和一只干净的玻璃罐，初夏的阳光洒进来" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} ${site.hero.stickerTop}</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('clover')} ${site.hero.stickerBottom}</span>
       </div>
@@ -97,7 +97,7 @@ const newFriendFeature = () => {
       </div>
       <div class="intro__grid">
         <figure class="intro__portrait">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的浅色地垫上，两岁的男孩扶着沙发站着，脚边散着问题本和一只黄绿色的球" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，两岁的男孩仰头伸手指着，姐姐蹲下来和他平视，手里拿着问题本和笔，脚边有一只黄绿色的球和一本图画书" width="1024" height="768" loading="lazy" />
           <figcaption>地垫 · 于清华问“为什么”的地方</figcaption>
         </figure>
         <div class="intro__copy">
@@ -291,7 +291,7 @@ const twoWorlds = () => `
     <div class="world-grid">
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，两岁的男孩仰头问“为什么”，姐姐蹲下来和他平视，手里拿着问题本" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，两岁的男孩仰头伸手指着，姐姐蹲下来和他平视，手里拿着问题本和笔，脚边有一只黄绿色的球和一本图画书" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>
@@ -302,7 +302,7 @@ const twoWorlds = () => `
       </article>
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/camphor-window.webp')}" alt="北楼四层的窗边，窗外一棵大樟树的树冠近在眼前，窗台上摊着问题本和一支笔" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/camphor-window.webp')}" alt="北楼四层的窗边，木窗敞开，窗外大樟树的树冠近在眼前，窗台上摊着翻开的笔记本、一支笔和一只小玻璃罐" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#5F7A57;--tag-soft:#EDF2E8">在学校</span>

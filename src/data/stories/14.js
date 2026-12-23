@@ -9,9 +9,9 @@ export default {
     '四月十八日，家长会。爸爸换上出门的衬衫，带了笔记本提前半小时出门。佳宜在家坐立不安，弟弟以为爸爸去看演出。爸爸回来，本子上记了四页：吴老师说思维跳，陈老师说心细但不敢发言。会后每位家长收到一张字条，写着自己孩子的一个优点——佳宜那张写的是“她问的问题，比她的答案珍贵”。爸爸还坦白：自己小时候也不敢说话。当晚，冰箱上多了一张“家庭第一条”。',
   cover: {
     src: 'images/stories/14.webp',
-    alt: '夜晚的家里，爸爸把一张折叠的字条递给扎羊角辫的女孩，餐桌上摊开一本记满字的笔记本，冰箱门上贴着一张手写纸；一个一岁多的男孩踮脚伸长胳膊想去够那张字条',
+    alt: '夜晚的家里，爸爸把一张折叠的字条递给扎星星发夹的女孩，桌上摊着一本写满字的笔记本；一个一岁多的男孩趴在餐桌边，伸长胳膊想去够那张字条，冰箱门上贴着一张便条',
     description:
-      '春夜的家中：餐桌灯光暖黄，一位父亲把一张对折的小纸条递给一个扎羊角辫的女孩，桌上摊着一本写得密密麻麻的笔记本和一支笔；冰箱门上贴着一张手写的纸条；一个一岁多的小男孩踮着脚、伸着胖胳膊想去够那张字条，表情着急；父亲穿着衬衫，温和地笑着。温暖、家常、带一点郑重的气氛。',
+      '春夜的家中：餐桌灯光暖黄，一位穿蓝色连帽衫的父亲把一张对折的小纸条递给扎星星发夹的女孩，桌上摊着一本写得密密麻麻的笔记本和一支笔；冰箱门上贴着一张画着歪歪扭扭线条的便条；一个一岁多的小男孩趴在餐桌边，伸长胳膊想去够那张字条，表情着急；父亲温和地笑着。温暖、家常、带一点郑重的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy Chinese home on a spring night. Around a dining table under warm pendant light, a father in a shirt hands a folded slip of paper to a braided girl; a notebook filled with dense handwriting lies open on the table with a pen; a handwritten note is stuck on the fridge door; a toddler boy on tiptoe stretches his chubby arms trying to grab the slip, eager expression. Warm, homely, slightly solemn mood, no readable text. 4:3."
   },

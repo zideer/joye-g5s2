@@ -9,9 +9,9 @@ export default {
     '期末复习最后一周，陈老师的嗓子哑了。她改用板书上课，敲桌子提问，教室里第一次安静得能听见粉笔灰落地。佳宜用奶奶的方子煮了梨汤带去，在办公室看见桌上一摞旧本子——十几届学生的问题本。陈老师在本子上写字回应：当老师最怕的不是嗓子哑，是没有人接话。“这两天，你们接得挺好。”明天，瓶子就要开了。',
   cover: {
     src: 'images/stories/28.webp',
-    alt: '期末复习的教室里，女老师在黑板上写下一行粉笔字，转身用手指了指自己的喉咙，笑着摆手；学生们纷纷举手，桌上放着保温壶和摊开的习题',
+    alt: '期末复习的教室里，女老师站在黑板前，黑板上只留下一串粉笔短划，她转身用手按着喉咙，笑着摇头；孩子们坐得笔直，纷纷举手；讲台上放着一只保温壶和一杯梨汤',
     description:
-      '六月末的教室：一位女老师站在黑板前，刚写完一行粉笔字，转身指着自己的喉咙摆手微笑；全班学生坐得笔直，好几个举着手，眼神明亮；讲台上放着一只保温壶和一个玻璃杯，杯子里的梨汤温热；窗外阳光炽亮，树影投在习题册上；黑板槽里粉笔灰细细堆着。安静、默契、带着一点心疼的暖气氛。',
+      '六月末的教室：一位女老师站在黑板前，黑板上只有刚写下的一串粉笔短划，她转过身，一只手按着自己的喉咙，笑着摇摇头；学生们坐得笔直，扎星星发夹的女孩、戴圆眼镜的男孩和扎双辫的女孩都高高举起了手；讲台上放着一只保温壶和一个玻璃杯，杯里的梨汤微微发亮；窗外阳光炽亮，树影落在墙上，粉笔灰在光里浮动。安静、默契、带着一点心疼的暖气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom in late June. A female teacher stands at the blackboard after writing a chalk line, turning with a hand at her throat, smiling and shaking her head; students sit straight, several raising hands with bright eyes; a thermos and a glass cup of pear soup on the desk; sunlight outside the window, leaf shadows on workbooks; fine chalk dust in the tray. Quiet, tacit, tenderly warm mood, no readable text. 4:3."
   },

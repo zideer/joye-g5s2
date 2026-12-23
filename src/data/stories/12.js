@@ -9,9 +9,9 @@ export default {
     '四月九日，依菡把画板收进了柜子——她的数学测验只考了七十多分，家里说先“收收心”。那几天她上课走神，草稿纸边角全是偷偷画的小图。吴老师没有批评，反而在她的一道几何题旁边画了个小框：“辅助线，就像构图。”一星期后，依菡交出一沓“数学画”：平行线的森林、对称的蝴蝶、按比例缩小的星空。吴老师说：画画的人，眼里有比例，心里有耐心——这就是理由。',
   cover: {
     src: 'images/stories/12.webp',
-    alt: '一张课桌上摊着数学作业本和一沓画纸，作业本的几何图形旁边画着一只精致的蝴蝶和一片平行线的森林，一个短发女孩的手指正按在画纸上，窗外是春天的光',
+    alt: '一张课桌的特写：摊开的数学作业本上画着三角形和辅助线，旁边一张画纸画着一只对称的蝴蝶和一片平行线构成的森林；扎双辫的女孩的淡紫色衣袖和系着红丝带的辫子垂在画纸旁，手指轻轻按着纸边',
     description:
-      '午后的课桌特写：摊开的数学作业本上画着三角形和辅助线，旁边一沓画纸，最上面一张画着一只对称的蝴蝶和一片由平行线构成的森林；一个短发女孩的手指轻轻按在画纸边缘，铅笔搁在一旁；作业本空白处用铅笔画了一个小小的构图框；窗外春天的阳光斜照进来，把纸面照得发亮。安静、专注、带一点倔强的气氛。',
+      '午后的课桌特写：摊开的数学作业本上画着三角形和辅助线，页角有一枚红笔小勾；旁边一沓画纸，最上面一张画着一只对称的蝴蝶和一片由平行线构成的森林；扎双辫的女孩的淡紫色衣袖和系着红丝带的辫子垂在画纸旁，手指轻轻按在纸边，铅笔搁在一旁；窗外春天的阳光斜照进来，把纸面照得发亮。安静、专注、带一点倔强的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a close view of a school desk in afternoon light. An open math notebook with triangles and a penciled auxiliary line, beside it a stack of drawing paper, the top sheet showing a symmetrical butterfly and a forest of parallel lines; a short-haired girl's fingers resting on the edge of the paper, a pencil lying nearby; a small composition frame sketched in the notebook margin; spring sunlight slanting across the paper. Quiet, focused, slightly stubborn mood, no readable text. 4:3."
   },

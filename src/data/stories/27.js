@@ -9,9 +9,9 @@ export default {
     '六月二十日，夏至。恒之把春分测影的竿子又插回操场：正午影子只有四十三厘米，比春分短了一大截——夏至影最短，冬至影最长。中午回家，奶奶做夏至凉面，说“冬至饺子夏至面”。傍晚，小队在操场玩到很晚，八点天还亮着，蝉一直叫。恒之说：从明天起，白天一天比一天短。可夏天，才刚刚开始。',
   cover: {
     src: 'images/stories/27.webp',
-    alt: '夏至正午的操场上，一个男孩蹲在竹竿旁用卷尺量影子，影子短短的；扎羊角辫的女孩举着记录本遮阳，远处同伴在树荫下招手；天空湛蓝，蝉鸣般的炽亮阳光',
+    alt: '夏至正午的操场上，戴眼镜的男孩蹲在竹竿旁，拉着卷尺量地上一小截影子；扎星星发夹的女孩把摊开的书举在头顶遮阳，笑得眯起眼；远处树荫下，扎双辫的女孩和同学们朝这边招手',
     description:
-      '夏至正午的小学操场：一根竹竿笔直地立着，影子只有短短一截，一个男孩蹲着拉卷尺读数，额头有汗；扎羊角辫的女孩举着记录本挡太阳，眯着眼看数字；远处梧桐树荫下几个同学招手；天空蓝得发白，地面被晒得发亮，热浪微颤。炽热、明亮、专注的气氛。',
+      '夏至正午的小学操场：一根竹竿笔直地立着，影子只有短短一截，戴圆眼镜的男孩蹲着把卷尺拉在那截短影子上，额头挂着汗；扎星星发夹的女孩把一本摊开的书举在头顶挡太阳，笑着眯起眼；远处大树荫下，扎双辫的女孩抱着本子和几个同学朝这边挥手；天空蓝得发白，地面被晒得发亮。炽热、明亮、专注的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school playground at summer solstice noon. A bamboo pole stands straight with only a short shadow; a boy squats reading a measuring tape, sweat on his forehead; a braided girl shields the sun with her notebook, squinting at the numbers; classmates wave from plane-tree shade; sky white-blue, ground glaring bright, faint heat shimmer. Blazing, bright, focused mood, no readable text. 4:3."
   },

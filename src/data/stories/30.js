@@ -9,9 +9,9 @@ export default {
     '六月二十七日，六年级毕业典礼。五（3）班二十个代表观礼，还唱了《送别》。台上，六年级的学生代表讲话、给老师献花，六年级的班主任哭了。台下，子默问“明年我们毕业，你哭不哭”，谁也没笑。散场的时候，六年级把纸飞机从礼堂门口扔出来，晚霞底下满操场飞。佳宜捡起一只：机翼上写着两个字，再见。',
   cover: {
     src: 'images/stories/30.webp',
-    alt: '学校礼堂里，六年级毕业生坐在前排，几个五年级孩子站在侧边合唱，一个女生抱着花束鞠躬；礼堂外门口，纸飞机在晚霞里飞散',
+    alt: '学校礼堂里，扎星星发夹的女孩、扎双辫的女孩和戴圆眼镜的男孩坐在观众席前排仰头歌唱；舞台上，毕业生捧着花束向老师鞠躬，一位老师侧过脸擦眼泪；几只纸飞机飞过红横幅前，侧门透进傍晚的天光',
     description:
-      '学校礼堂的毕业典礼：舞台上挂着红横幅，六年级毕业生坐前排，校服整齐；侧边站着一小队五年级孩子正在合唱，一个扎羊角辫的女孩也在其中，神情认真；台上一个毕业生代表捧着花束向老师鞠躬，一位女老师侧过脸擦眼泪；礼堂门口外是傍晚的天光，几只纸飞机正被抛向空中。庄重、微酸、带一点少年气的明亮气氛。',
+      '学校礼堂的毕业典礼：舞台上挂着一面纯红的横幅，六年级毕业生在台上一字排开，一个毕业生代表捧着花束向老师深深鞠躬，女老师侧过脸擦眼泪；礼堂一侧的合唱队里，扎星星发夹的女孩、扎双辫的女孩和戴圆眼镜的男孩站在一起放声歌唱，神情认真；台下坐满学生，几只白纸飞机在半空滑翔；礼堂侧门透进金黄的傍晚天光。庄重、微酸、带一点少年气的明亮气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school auditorium graduation ceremony. A red banner on the stage, sixth-graders seated in neat rows in front; to the side a small choir of fifth-graders singing, a braided girl among them earnest; on stage a graduate bows with a bouquet to a teacher who turns to wipe her eyes; beyond the auditorium door, evening light and paper planes thrown into the air. Solemn, bittersweet, boyishly bright mood, no readable text. 4:3."
   },

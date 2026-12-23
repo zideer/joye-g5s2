@@ -9,9 +9,9 @@ export default {
     '三月二十日，春分。陈老师把第二节数学课搬到操场上：恒之带来自制的竿子和刻度纸板，全班分四组测影。影长每小时缩短，十一点五十三分报出“八十一点五厘米”，最短——那一刻就是正午，影子的方向就是正北。子默追了一节课自己的影子，一次也没踩到。晚上奶奶说“春分到，蛋儿俏”，弟弟磕破一个蛋，佳宜撒一撮盐，把蛋立了起来。',
   cover: {
     src: 'images/stories/08.webp',
-    alt: '小学操场上，一群孩子围着一根插在地上的竹竿和一块刻度纸板，一个戴眼镜的男孩趴在地上读卷尺，一个女孩举着速写本画影子，另两个男孩在跑道边追影子，春日正午的阳光把所有人的影子缩在脚边',
+    alt: '春日正午的操场上，中心插着一根细竹竿，一个戴眼镜的男孩趴在地上读卷尺，扎双辫的女孩对着画本画那道竿影，扎星星发夹的女孩端着垫板记录；远处两个男孩弯腰去踩自己的影子',
     description:
-      '春日的操场：中央插着一根细竹竿，旁边立着一块铅笔刻度的硬纸板；一个男孩趴在地上，眯眼读卷尺上的数字，另一个女孩举着速写本，画那道细细的竿影；几个同学围着记录垫板；远处跑道上两个男孩弯腰去踩自己的影子，影子短短的缩在脚底；正午阳光明亮，梧桐树刚冒出新芽；整体明亮、轻盈、有探究感的气氛。',
+      '春日的操场：中央插着一根细竹竿，穿水手领外套的男孩举着一块画着刻度的硬纸板；一个戴圆眼镜的男孩趴在地上，眯眼读卷尺，一个扎双辫的女孩对着画本速写那道细细的竿影，扎星星发夹的女孩端着垫板在旁记录；远处跑道上两个男孩弯腰去够自己的影子，影子短短地缩在脚边；正午阳光明亮，树梢刚冒出新芽。明亮、轻盈、有探究感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school playground at spring equinox noon. A slim bamboo pole stands planted in the ground with a pencil-graduated cardboard board beside it; a boy lies on his stomach squinting at a measuring tape, a girl draws the thin pole shadow in a sketchbook; classmates gather around a clipboard; on the far track two boys bend down trying to step on their own short shadows tucked under their feet; bright noon light, plane trees newly budding. Bright, light, curious mood, no readable text. 4:3."
   },

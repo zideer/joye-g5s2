@@ -9,9 +9,9 @@ export default {
     '五月二十一日，小满。恒之带来一束爷爷寄来的新麦穗，教室里每人分到一穗，搓开麦壳，麦粒还是软的。陈老师说，二十四节气里有小暑大暑、小雪大雪，却只有小满，没有大满——麦子灌浆将满未满，是一年里最有指望的日子。晚上弟弟学话，一个词只说一半，一家人笑作一团。佳宜写下：不着急满，小满，挺好。',
   cover: {
     src: 'images/stories/20.webp',
-    alt: '教室窗台上放着一束青黄相间的麦穗，一个男孩捏着一穗教大家搓麦粒，同学们手掌心里托着几颗青白麦粒；窗外是初夏的树影',
+    alt: '教室窗台上放着一束青黄相间的麦穗，戴圆眼镜的男孩双手捧着搓出来的青白麦粒给同伴看，扎双辫的女孩和扎星星发夹的女孩也各自捏着几粒细看；窗外是初夏蓝天和绿树',
     description:
-      '初夏的教室：窗台上摆着一束青黄相间的麦穗，麦芒细长；几个孩子围在窗边，一个男孩拿起一穗示范搓麦壳，掌心里躺着几颗青白色的嫩麦粒；扎羊角辫的女孩把麦粒托在手心仔细看；阳光穿过麦芒，在桌面上落下细碎的影子；窗外绿树成荫，天空很蓝。清新、明亮、带一点田野气息的气氛。',
+      '初夏的教室：窗台上摆着一束青黄相间的麦穗，麦芒细长；三个孩子挤在窗边，戴圆眼镜的男孩双手捧着搓出来的青白色嫩麦粒，掌心里白白的一片；扎双辫的女孩指尖拈着几粒，低头细看；扎星星发夹的女孩攥着一小把，也凑过去看；阳光穿过麦芒，在窗台落下细碎的影子；窗外绿树成荫，天空很蓝。清新、明亮、带一点田野气息的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom in early summer. A bundle of green-yellow wheat ears with long awns rests on the windowsill; several children gather by the window, a boy rubbing an ear between his palms to show the green-white soft grains; a braided girl examines grains in her palm; sunlight through the awns casts tiny shadows on the desk; green trees and blue sky outside. Fresh, bright, faint field-breeze mood, no readable text. 4:3."
   },

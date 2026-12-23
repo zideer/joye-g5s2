@@ -9,9 +9,9 @@ export default {
     '六月，学校给每个班拍年度合影，贴进走廊文化墙。五（3）班拍照这天，摄影师按身高排队、整衣领、喊口令。拍第二张时，弟弟从奶奶怀里挣脱，跑进队伍，蹲在第一排的空隙里——咔嚓一声，成了照片里多出来的一个人。照片挂上墙，别的班都问这个小胖孩是谁。陈老师说：明年这个时候，你们就该毕业了。一张照片，把这一天钉住了。',
   cover: {
     src: 'images/stories/26.webp',
-    alt: '操场上全班排成三排准备合影，前排中间蹲着一个快两岁的男孩，被旁边的女孩扶着肩膀；摄影师架着三脚架在镜头后比手势，远处教学楼挂着红条幅',
+    alt: '操场上，全班同学在大樟树下排成三排准备合影，前排中间坐着一个穿浅蓝色小T恤的男孩，扎星星发夹的女孩站在他身后，笑着把手搭在他的肩上；摄影师在三脚架后比着手势',
     description:
-      '六月操场的班级合影现场：全班同学排成三排，站在梧桐树影里，前排中间蹲着一个快两岁的小男孩，穿着浅蓝色小T恤，一个扎羊角辫的女孩笑着扶他的肩膀；摄影师弯腰对着三脚架上的相机比手势；孩子们白衬衫、深色裤子，有人领子歪了，有人踮着脚；背景是教学楼和一排绿树，阳光明亮。整齐中带着调皮、温暖的气氛。',
+      '六月操场的班级集体照现场：全班同学排成三排，站在大樟树的树荫里，前排坐在小凳上；前排中间坐着一个两岁左右的小男孩，穿着浅蓝色小T恤，转头好奇地张望，扎星星发夹的女孩站在他身后，笑着把手搭在他肩上；孩子们白衬衫、深色裤裙，戴圆眼镜的男孩和胖男孩也在其中咧嘴笑；一侧摄影师弯腰对着三脚架上的相机比手势；背景是教学楼和绿树，阳光明亮。整齐中带着调皮、温暖的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school class photo on a sports field in June. The whole class lined up in three rows under plane-tree shade; in the front row center crouches a nearly two-year-old boy in a light blue tee, a braided girl smiling with a hand on his shoulder; a photographer bends to his tripod gesturing; children in white shirts and dark trousers, one crooked collar, one on tiptoe; teaching building and green trees behind, bright sunlight. Neat yet mischievous, warm mood, no readable text. 4:3."
   },

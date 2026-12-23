@@ -9,9 +9,9 @@ export default {
     '二月十九日，五（3）班的问题银行正式开张：一只纸盒当金库，每人一本小本子当存折，恒之当行长，清和管账。规则是：存进一个问题，才能取走一个问题；利息不是钱，是你试着回答时冒出来的那个新问题。佳宜存进“为什么弟弟的问题比我的多”，取到依菡的“画不完的画，算不算画完了”。回到家，她发现弟弟把问题本撕了一页。',
   cover: {
     src: 'images/stories/03.webp',
-    alt: '教室讲台上一只贴着“问题银行”纸条的纸盒，孩子们排队递纸条，黑板上画着存折和利息的示意图',
+    alt: '教室讲台上摆着一只贴着空白标签的硬纸盒，扎蓝格子发夹的女孩捧着红皮本子，戴圆眼镜的男孩守在盒后，几个孩子排着队往盒里投纸条',
     description:
-      '中国小学教室里的“问题银行”开张日：讲台上摆着一只硬纸盒，盒身贴着手写的纸条标签；孩子们排成小队，手里捏着写满字的纸条往盒口投；黑板上用粉笔画着简单的存折格子、箭头和一个问号；窗边有绿萝，午后阳光把纸盒的影子拉长。认真又有点游戏感的气氛。',
+      '中国小学教室里的“问题银行”开张日：讲台上摆着一只硬纸盒，盒身贴着一张空白标签；一个扎蓝格子发夹的女孩捧着红皮本子站在盒旁，戴圆眼镜的男孩守在盒后，同学们排成小队，把手里的纸条往盒口投；黑板上用粉笔画着格子、箭头和一个问号；窗边有绿萝，午后阳光把纸盒的影子拉长。认真又有点游戏感的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom on a playful 'question bank' day. A cardboard box with a hand-lettered paper label sits on the desk; children line up holding folded notes, dropping them into the slot; a simple passbook grid, arrows and a question mark drawn in chalk on the blackboard; a green pothos by the window, afternoon light stretching the box's shadow. Earnest yet playful mood, no readable text. 4:3."
   },

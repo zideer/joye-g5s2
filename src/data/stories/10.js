@@ -9,9 +9,9 @@ export default {
     '四月一日，愚人节。子默仿着陈老师的红笔，给佳宜写了一张“作文语句不通，重写一遍”的假批条。佳宜当真，翻了半天作文本，越翻越急，眼泪掉了下来。子默慌了，当场认错。陈老师没发火，只在黑板上画了一杆秤：“玩笑的秤，在别人手里。”那天的作业是：回家给家人开一个“暖玩笑”——让被逗的人也能笑的玩笑。',
   cover: {
     src: 'images/stories/10.webp',
-    alt: '教室里，一个扎羊角辫的女孩眼睛红红地看着作文本，一个胖男孩低着头把一张纸条推到她桌上，同学们围在旁边；黑板上用粉笔画着一杆大秤，秤盘一头画着笑脸',
+    alt: '教室里，扎星星发夹的女孩眼睛红红地看着摊开的本子，一个胖男孩低着头把一张画着红笔痕迹的纸条推到她桌上，同学们在旁边探头看；黑板上画着一杆粉笔大秤，一只秤盘里画着笑脸',
     description:
-      '四月一日的五年级教室：一个扎羊角辫的女孩坐在座位上，眼眶红红地盯着摊开的作文本；一个胖男孩低着头站在她桌旁，把一张写着红字的纸条慢慢推过去，表情又慌又愧；周围同学有的探头有的抿嘴；黑板上用粉笔画着一杆老式杆秤，一头是个笑脸；窗外春天的光照进来，落在课桌上。略带窘迫、化开的暖意与成长的气氛。',
+      '四月一日的五年级教室：扎星星发夹的女孩坐在座位上，眼眶红红地盯着摊开的本子；一个胖男孩低着头站在她桌旁，把一张写着红笔痕迹的纸条慢慢推过去，神情又慌又愧；周围同学有的探头有的抿嘴；黑板上用粉笔画着一杆老式杆秤，秤盘里画着一个笑脸；窗外的光照进来，落在课桌上。略带窘迫、化开的暖意与成长的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom on April Fool's Day. A braided girl sits with reddened eyes staring at her open composition notebook; a chubby boy stands by her desk head down, pushing a small slip of paper with red marks toward her, flustered and ashamed; classmates peek around; on the blackboard a large old-fashioned balance scale drawn in chalk, a smiling face in one pan; spring light through the window. Slightly awkward, warming, growing-up mood, no readable text. 4:3."
   },
